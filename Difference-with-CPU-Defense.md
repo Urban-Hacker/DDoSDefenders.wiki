@@ -5,7 +5,7 @@ DDoS defenders was inspired by the mobile game [CPU Defense](https://github.com/
 * The ingame currency in DDoS defender is called SATs, in reference to Satoshi the smallest denomination of Bitcoin, this is equivalent to bits in CPU defender.
 * SATs tend to carry over your next battle but with conditions.
 
-## Upgrade:
+## Upgrade:
 * In DDoS defenders the player can use smartcontracts to hire subcontractor to perform special operation to ehnance / improve some of their stats. In this hyper competitive future there are no loyalty, thus the player can hire / fire on a whim.
 
 ## 
