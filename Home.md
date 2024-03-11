@@ -1,4 +1,4 @@
-# DDoSDefenders wiki
+# DDoS Defenders wiki
 
 "DDoS Defenders" transforms you into the newest recruit at DDoS Defenders Inc., where your mission is crucial: safeguard the network from a relentless onslaught of cyber threats aiming to bring it to its knees.
 
