@@ -4,3 +4,4 @@ In "DDoS Defenders," your network is facing a barrage of spam packets to overwhe
 
 Your arsenal includes the indispensable "SUB" (Subtractor) node, capable of "killing" a packet by dropping its TTL below zero. For a strategic edge, you can also deploy the "SHF" (Shift) chip to dilute the attackers' strength, effectively dividing their TTL by 2.
 
+DDoS Defenders Inc. isn't just thwarting attacks; it's gathering invaluable intelligence. With each packet you successfully neutralize, the company mines a wealth of data. For every digit in the code of a decimated cyber threat, you earn one SAT that can be used to buy various upgrades and equipment. 
