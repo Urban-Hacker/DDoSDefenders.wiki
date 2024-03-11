@@ -1,0 +1,6 @@
+# Network Mechanics
+
+In "DDoS Defenders," your network is facing a barrage of spam packets to overwhelm your defenses. Each packet carries a "Time To Live" (TTL) counter, a crucial metric dictating its lifespan within your network. Nodes across your domain possess the power to decrement this TTL, a vital tactic to prevent these malicious packets from perpetually congesting the system. Keep a vigilant eye on your network map; any nefarious packet that penetrates to the "core" will inflicts substantial damage.
+
+Your arsenal includes the indispensable "SUB" (Subtractor) node, capable of "killing" a packet by dropping its TTL below zero. For a strategic edge, you can also deploy the "SHF" (Shift) chip to dilute the attackers' strength, effectively dividing their TTL by 2.
+
